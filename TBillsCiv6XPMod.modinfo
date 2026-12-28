@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="d4f8a2c1-7b3e-4e9a-9c5d-1f6b8e3a2d4c" version="1">
+  <Properties>
+    <Name>TBill's Civ6 XP Mod</Name>
+    <Teaser>Full combat XP against Barbarians for the entire game.</Teaser>
+    <Description>Removes the Barbarian experience level cap and soft cap so units continue gaining normal combat XP—including all bonuses from governments, policies, city-states, buildings, and wonders—against Barbarians for the entire game.</Description>
+    <Authors>TBill</Authors>
+    <AffectsSavedGames>0</AffectsSavedGames>
+    <CompatibleVersions>1.2,2.0</CompatibleVersions>
+  </Properties>
+  <InGameActions>
+    <UpdateDatabase id="TBillsCiv6XPMod_Gameplay">
+      <Properties>
+        <LoadOrder>1000</LoadOrder>
+      </Properties>
+      <File>Data/TBillsCiv6XPMod.sql</File>
+    </UpdateDatabase>
+  </InGameActions>
+  <Files>
+    <File>Data/TBillsCiv6XPMod.sql</File>
+  </Files>
+</Mod>

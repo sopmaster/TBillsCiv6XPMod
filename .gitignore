@@ -1,0 +1,12 @@
+# OS / Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+.vscode/
+
+# Civ6 / ModBuddy build artifacts
+*.civ6suo
+*.civ6sln.docstates
+Build/
